@@ -1,0 +1,19 @@
+{
+  "intent_id": "123e4567-e89b-12d3-a456-426614174000",
+  "parent_intent_id": null,
+  "timestamp": "2023-10-27T10:00:00Z",
+  "campaign_phase": "Recon",
+  "action": {
+    "type_": "ReconScan",
+    "tool": "nmap",
+    "parameters": {
+      "target": "10.0.0.0/24",
+      "port_range": "1-1024"
+    }
+  },
+  "constraints": {
+    "max_noise": "Low",
+    "timeout_ms": 5000
+  },
+  "rationale": "Initial reconnaissance to identify high-value targets."
+}

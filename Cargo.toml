@@ -1,0 +1,11 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/arm-core",
+    "crates/arm-runtime",
+    "crates/arm-twin",
+]
+
+[profile.release]
+opt-level = 3
+lto = true

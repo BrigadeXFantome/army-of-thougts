@@ -1,0 +1,16 @@
+{
+  "intent_id": "22222222-2222-2222-2222-222222222222",
+  "parent_intent_id": null,
+  "timestamp": "2023-10-27T10:00:00Z",
+  "campaign_phase": "Recon",
+  "action": {
+    "type_": "ReconScan",
+    "tool": "nmap",
+    "parameters": {"target": "10.0.0.5"}
+  },
+  "constraints": {
+    "max_noise": "High",
+    "timeout_ms": 5000
+  },
+  "rationale": "Full port scan."
+}

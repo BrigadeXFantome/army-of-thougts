@@ -1,0 +1,23 @@
+[project]
+name = "arm-brain"
+version = "0.1.0"
+description = "Cognitive Layer for Army of Thoughts"
+requires-python = ">=3.9"
+dependencies = [
+    "langgraph>=0.0.20",
+    "langchain>=0.1.0",
+    "langchain-openai>=0.1.0",
+    "neo4j>=5.0",
+    "pydantic>=2.0",
+    "grpcio>=1.60.0",
+    "grpcio-tools>=1.60.0",
+    "openai>=1.0.0",
+    "requests>=2.31.0"
+]
+
+[build-system]
+requires = ["setuptools>=45"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
